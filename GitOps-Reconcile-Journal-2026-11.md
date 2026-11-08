@@ -13,3 +13,25 @@ Latest completed Action: failure at 2026-11-08T19:27:03Z; release readback unava
 - Source run: `42515053783` (attempt 1)
 - Dedupe key: `siren-observer/observability-gitops:42515053783:1`
 
+## 2026-11-08T20:23:43+00:00 · siren-observer/observability-gitops
+
+<!-- reconcile:siren-observer/observability-gitops:7b499bc0-d962-11f1-8ca8-2060e7758d32:42131171282 -->
+
+Latest completed Action: success at 2026-11-05T23:48:41Z; release evidence: Healthy. Evidence: https://github.com/siren-observer/observability-gitops/actions/runs/42131171282. Inspection: https://github.com/re8ch/service-backend/actions/runs/42519772341.
+- observability-chart-re8ch-opentelemetry-operator sha256:6a53fe114991d12e98f3f2024578d80b89a975739844f1a9c91f245b81305cea aligned health=receipt readback
+- observability-domain-grafana sha256:50ccbb2b90172a0374b534760bfe01033b8aa62958e332f4827984f87a9d8354 aligned health=receipt readback
+- observability-chart-victoria-metrics-operator sha256:949db62cae0e88540a410ca8b78ba001a28b70a20fbbb6bc6e685bff90b8e8da aligned health=receipt readback
+- observability-chart-birfucate-metering sha256:a57020659b15a666d449249c5a3a8e7f3438f09e910c193404d96175368a9e62 aligned health=receipt readback
+- observability-domain-opencost sha256:f9ae5ec563c719ea3344cf2687c3a9a7fc81b77f6ede7ce7c2cdf32506616b23 aligned health=receipt readback
+- observability-kube-state-metrics sha256:ec63fed08a0b304ac571396bea8793d5448568eb5a03bd1f467cfd206bdaff77 aligned health=receipt readback
+- observability-domain-supabase-pg-re8ch sha256:4cb5f28a41c6dfd633b69dbd6fad5f54edbd266a4483d34c2d5d4a9a2b43060a aligned health=receipt readback
+
+- Source: `siren-observer/observability-gitops`
+- State: `Healthy`
+- Action: `Observe Only`
+- Revision: `7f9e4f81067825c305e888939d3a3886c6f973df`
+- Source run: `42131171282` (attempt 1)
+- Dedupe key: `siren-observer/observability-gitops:7b499bc0-d962-11f1-8ca8-2060e7758d32:42131171282`
+- Release: `435781501`
+- Kubernetes receipt: `gitops-events/release-7b499bc0-d962-11f1-8ca8-2060e7758d32`
+
