@@ -35,3 +35,16 @@ Latest completed Action: success at 2026-11-05T23:48:41Z; release evidence: Heal
 - Release: `435781501`
 - Kubernetes receipt: `gitops-events/release-7b499bc0-d962-11f1-8ca8-2060e7758d32`
 
+## 2026-11-09T21:03:36+00:00 · siren-observer/observability-gitops
+
+<!-- reconcile:siren-observer/observability-gitops:42629337425:1 -->
+
+Latest completed Action: failure at 2026-11-09T13:53:29Z; release readback unavailable. Evidence: https://github.com/siren-observer/observability-gitops/actions/runs/42629337425. Inspection: https://github.com/re8ch/service-backend/actions/runs/42698643164.
+
+- Source: `siren-observer/observability-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `b24afa714763439db01daf39dc6a781750843c3b`
+- Source run: `42629337425` (attempt 1)
+- Dedupe key: `siren-observer/observability-gitops:42629337425:1`
+
