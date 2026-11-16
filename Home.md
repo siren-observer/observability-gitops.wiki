@@ -1,7 +1,11 @@
 # observability-gitops GitOps Wiki
 
-This Wiki stores repository-specific GitOps reconcile journals and operational context.
+This Wiki curates repository-specific GitOps history and operational context.
 
 - Routine successful reconciles are recorded in monthly journal pages.
-- Failures are tracked as Issues and surfaced in the operations Project.
-- Git and Kubernetes remain the desired-state and runtime authorities.
+- Delivery work and failures use Issues linked to the Project.
+- Reusable investigations and design decisions use [Discussions](https://github.com/siren-observer/observability-gitops/discussions).
+- Raw telemetry and high-volume Kubernetes output remain in observability backends.
+- Git stores reviewed desired state; Kubernetes provides runtime evidence.
+
+Start with [the runtime-context Discussion](https://github.com/siren-observer/observability-gitops/discussions/99) and parent Feature [#97](https://github.com/siren-observer/observability-gitops/issues/97).
