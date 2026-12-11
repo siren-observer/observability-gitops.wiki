@@ -117,3 +117,16 @@ Latest completed Action: failure at 2026-12-09T19:12:23Z; release readback unava
 - Source run: `48380429185` (attempt 1)
 - Dedupe key: `siren-observer/observability-gitops:48380429185:1`
 
+## 2026-12-11T03:41:58+00:00 · siren-observer/observability-gitops
+
+<!-- reconcile:siren-observer/observability-gitops:48645441900:1 -->
+
+Latest completed Action: failure at 2026-12-10T21:05:54Z; release readback unavailable. Evidence: https://github.com/siren-observer/observability-gitops/actions/runs/48645441900. Inspection: https://github.com/re8ch/service-backend/actions/runs/48707633050.
+
+- Source: `siren-observer/observability-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `aed843da561cbb6c6cec28a7d4c61a0e2ee1bfb3`
+- Source run: `48645441900` (attempt 1)
+- Dedupe key: `siren-observer/observability-gitops:48645441900:1`
+
