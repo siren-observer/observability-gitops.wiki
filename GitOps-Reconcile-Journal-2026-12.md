@@ -365,3 +365,24 @@ Latest completed Action: success at 2026-12-19T11:09:26Z; release evidence: Unkn
 - Source run: `50478122509` (attempt 1)
 - Dedupe key: `siren-observer/observability-gitops:50478122509:1`
 
+## 2026-12-20T16:05:44+00:00 · siren-observer/observability-gitops
+
+<!-- reconcile:siren-observer/observability-gitops:50615717100:1 -->
+
+Latest completed Action: failure at 2026-12-20T11:03:40Z; release evidence: Failed. Evidence: https://github.com/siren-observer/observability-gitops/actions/runs/50615717100. Inspection: https://github.com/re8ch/service-backend/actions/runs/50647849884.
+- observability-chart-victoria-metrics-operator sha256:eb1a8cab2d4ac1335f7d5a7801cad69b0e86b2fad7b51a4f3b412df006e6fa26 applied health=unknown
+- observability-domain-opencost sha256:f9ae5ec563c719ea3344cf2687c3a9a7fc81b77f6ede7ce7c2cdf32506616b23 applied health=unknown
+- observability-chart-birfucate-metering-agent-federation sha256:fa29bb7ab7fe1dd6a6d76bd4221bd660082c52f96b93a37e9b581369100375e3 applied health=unknown
+- observability-domain-supabase-pg-re8ch sha256:4cb5f28a41c6dfd633b69dbd6fad5f54edbd266a4483d34c2d5d4a9a2b43060a applied health=unknown
+- observability-kube-state-metrics sha256:fd18c792cd835723367236eea8870444aa0f42e9cbb8e6434ba1e1d440927826 applied health=unknown
+- observability-domain-tenant-infrastructure sha256:4e218a66f924a24d214f52e85cc8e4e2494480bc08b0e83fe93dcc1973e02c07 applied health=unknown
+- observability-domain-qianwen-ops sha256:61bbec0ed2ee52fd34970bdf4aecdfe8d62ca3351741b83bdaa051524650663d applied health=unknown
+- observability-domain-grafana sha256:735867e8d715a8146cbeba45f9aebf5d8a5f462f95158fd287c65af63e725edc applied health=unknown
+
+- Source: `siren-observer/observability-gitops`
+- State: `Failed`
+- Action: `Reconcile`
+- Revision: `7b7918e818bbe9bfee49fcf43a4ff2a28b187aae`
+- Source run: `50615717100` (attempt 1)
+- Dedupe key: `siren-observer/observability-gitops:50615717100:1`
+
