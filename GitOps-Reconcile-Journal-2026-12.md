@@ -399,3 +399,35 @@ Latest completed Action: failure at 2026-12-21T13:14:59Z; release readback unava
 - Source run: `50806296503` (attempt 1)
 - Dedupe key: `siren-observer/observability-gitops:50806296503:1`
 
+## 2026-12-22T16:08:33+00:00 · siren-observer/observability-gitops
+
+<!-- reconcile:siren-observer/observability-gitops:51060460829:1 -->
+
+Latest completed Action: success at 2026-12-22T12:54:24Z. Resource state Degraded · healthy 0 · degraded 0 · unknown 8. Evidence: https://github.com/siren-observer/observability-gitops/actions/runs/51060460829. Inspection: https://github.com/re8ch/service-backend/actions/runs/51104970358.
+- observability-kube-state-metrics sha256:fd18c792cd835723367236eea8870444aa0f42e9cbb8e6434ba1e1d440927826 applied health=unknown
+- observability-domain-supabase-pg-re8ch sha256:4cb5f28a41c6dfd633b69dbd6fad5f54edbd266a4483d34c2d5d4a9a2b43060a applied health=unknown
+- observability-chart-birfucate-metering-agent-federation sha256:fa29bb7ab7fe1dd6a6d76bd4221bd660082c52f96b93a37e9b581369100375e3 applied health=unknown
+- observability-domain-grafana sha256:5e3af469e11ed7ee3cb6c163af7ffee70c6a4a198ff6ed03456fd8b85b8e5ed0 applied health=unknown
+- observability-domain-tenant-infrastructure sha256:6aca48dfaab012c4599a491a50fde997531116eeb06e729bb06088924f7c4ae7 applied health=unknown
+- observability-domain-qianwen-ops sha256:61bbec0ed2ee52fd34970bdf4aecdfe8d62ca3351741b83bdaa051524650663d applied health=unknown
+- observability-chart-victoria-metrics-operator sha256:eb1a8cab2d4ac1335f7d5a7801cad69b0e86b2fad7b51a4f3b412df006e6fa26 applied health=unknown
+- observability-domain-opencost sha256:f9ae5ec563c719ea3344cf2687c3a9a7fc81b77f6ede7ce7c2cdf32506616b23 applied health=unknown
+- observability-chart-birfucate-metering-kube-system · excluded from replay · no-accepted-state
+- observability-chart-birfucate-metering-observability-system · excluded from replay · no-accepted-state
+- observability-chart-birfucate-metering-toolhive-system · excluded from replay · no-accepted-state
+- observability-chart-incidentrelay · excluded from replay · no-accepted-state
+- observability-chart-re8ch-opentelemetry-operator · excluded from replay · blocked-or-suspended
+- observability-domain-flux-system · excluded from replay · no-accepted-state
+- observability-domain-globalping-system · excluded from replay · no-accepted-state
+- observability-domain-incidentrelay · excluded from replay · no-accepted-state
+- observability-domain-kube-system · excluded from replay · no-accepted-state
+- observability-domain-observability-system · excluded from replay · inventory drift
+- observability-domain-synthetic-monitoring · excluded from replay · no-accepted-state
+
+- Source: `siren-observer/observability-gitops`
+- State: `Degraded`
+- Action: `Reconcile`
+- Revision: `5c4766ac803f4cf352e52b281d35e589bc04cf77`
+- Source run: `51060460829` (attempt 1)
+- Dedupe key: `siren-observer/observability-gitops:51060460829:1`
+
